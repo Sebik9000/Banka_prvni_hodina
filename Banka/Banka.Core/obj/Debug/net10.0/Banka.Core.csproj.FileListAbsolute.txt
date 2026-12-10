@@ -1,0 +1,11 @@
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\bin\Debug\net10.0\Banka.Core.deps.json
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\bin\Debug\net10.0\Banka.Core.dll
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\bin\Debug\net10.0\Banka.Core.pdb
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.AssemblyInfoInputs.cache
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.AssemblyInfo.cs
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.csproj.CoreCompileInputs.cache
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.dll
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\refint\Banka.Core.dll
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\Banka.Core.pdb
+C:\Users\98969\Downloads\Banka_prvni_hodina\Banka\Banka.Core\obj\Debug\net10.0\ref\Banka.Core.dll
